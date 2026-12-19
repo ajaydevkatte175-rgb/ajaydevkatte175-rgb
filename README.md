@@ -2,9 +2,7 @@
 
 I'm a final-year B.Sc. student in Artificial Intelligence & Machine Learning at MIT Arts,
 Commerce & Science College, Alandi, Pune (graduating 2027). I was a Generative AI intern
-at MIT School of Distance Education (May to August 2026). Before that I spent 18 months as
-a sales executive at Top Stock Research, which taught me to start from what the other
-person actually needs.
+at MIT School of Distance Education (May to August 2026). 
 
 I'm looking for AI/ML engineer and GenAI engineer roles. I like building things that can
 be checked: typed inputs, tests, evaluation numbers anyone can reproduce, and an honest
